@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dana Point Property and Business News · Dana Point Properties</title>
+<meta name="description" content="A short weekly roundup of Dana Point property and business news: the harbor, the Lantern District, Doheny Village, planning decisions and business openings, with links to the original reporting.">
+<!-- HIDDEN UNTIL APPROVED: remove the next line when publishing -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://danapointproperties.com/news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dana Point Properties">
+<meta property="og:title" content="Dana Point Property and Business News">
+<meta property="og:description" content="A short weekly roundup of the property and business news that matters in Dana Point.">
+<meta property="og:url" content="https://danapointproperties.com/news/">
+<meta property="og:image" content="https://danapointproperties.com/img/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerial view of Dana Point Harbor with the words Dana Point Properties">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://danapointproperties.com/img/share-card.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0e2f38">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a harbor-chart band up top (depth contours, coordinates), then quiet
+   single-column reading sections on fog, with lantern amber used only for marks and links. */
+:root{
+  --bg:#f2f5f5;
+  --surface:#ffffff;
+  --ink:#10262d;
+  --muted:#52666c;
+  --line:#cdd8d9;
+  --accent:#8f5c0d;
+  --harbor:#0e2f38;
+  --harbor-ink:#eef4f3;
+  --harbor-muted:#a9c0c2;
+  --lantern:#e3a94a;
+  --display:"Marcellus","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1b20;--surface:#10272e;--ink:#e9f0ef;--muted:#9fb3b6;--line:#25424a;
+    --accent:#e3a94a;--harbor:#123943;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1b20;--surface:#10272e;--ink:#e9f0ef;--muted:#9fb3b6;--line:#25424a;
+  --accent:#e3a94a;--harbor:#123943;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lantern);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.05;letter-spacing:.005em}
+h2{font-size:clamp(1.6rem,4.2vw,2.3rem);line-height:1.15}
+h3{font-size:1.25rem;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.measure{max-width:62ch}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+
+.draftbar{background:var(--surface);border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.draftbar .wrap{padding-top:9px;padding-bottom:9px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.todo{border:1px dashed var(--accent);color:var(--accent);padding:1px 7px;border-radius:3px;font-size:.88em}
+
+.harbor{background:linear-gradient(90deg,rgba(9,34,41,.90) 0%,rgba(9,34,41,.78) 55%,rgba(9,34,41,.62) 100%),image-set(url(/img/dana-point-harbor.webp) type("image/webp"),url(/img/dana-point-harbor.jpg) type("image/jpeg")) center 45%/cover no-repeat,var(--harbor);color:var(--harbor-ink);position:relative;overflow:hidden}
+@media (max-width:760px){.harbor{background:linear-gradient(rgba(9,34,41,.84),rgba(9,34,41,.84)),image-set(url(/img/dana-point-harbor.webp) type("image/webp"),url(/img/dana-point-harbor.jpg) type("image/jpeg")) center 45%/cover no-repeat,var(--harbor)}}
+.portrait{width:220px;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px;border:1px solid var(--line)}
+.num{white-space:nowrap}
+.deals li{display:flex;flex-direction:column;gap:6px}
+.deals strong{font-weight:600}
+.card .view{border-top:1px solid var(--line);padding-top:12px}
+.card .view strong{color:var(--accent);font-weight:600}
+.harbor canvas{position:absolute;inset:0;width:100%;height:100%}
+.harbor .wrap{position:relative}
+nav{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:22px 0}
+nav .brand{font-family:var(--display);font-size:1.2rem;color:var(--harbor-ink);text-decoration:none}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav .links a{color:var(--harbor-muted);text-decoration:none;font-size:.95rem;font-weight:500;padding-bottom:3px;border-bottom:1px solid transparent}
+nav .links a:hover,nav .links a[aria-current="page"]{color:var(--harbor-ink);border-bottom-color:var(--lantern)}
+.hero{padding:56px 0 72px;display:flex;flex-direction:column;gap:22px}
+.hero .eyebrow{color:var(--lantern)}
+.hero p.lede{font-size:1.15rem;color:var(--harbor-ink);max-width:54ch}
+.hero p.by{color:var(--harbor-muted);font-size:.98rem}
+.btn{display:inline-block;align-self:flex-start;background:var(--lantern);color:#1b1608;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:2px}
+.btn:hover{filter:brightness(1.06)}
+
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.stack{display:flex;flex-direction:column;gap:20px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px 56px}
+@media (max-width:760px){.split{grid-template-columns:1fr}section{padding:48px 0}}
+.muted{color:var(--muted)}
+ul.marks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ul.marks li{padding:15px 0 15px 26px;border-top:1px solid var(--line);position:relative}
+ul.marks li:last-child{border-bottom:1px solid var(--line)}
+ul.marks li::before{content:"";position:absolute;left:0;top:1.55em;width:14px;height:2px;background:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:12px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 20px}
+.contact dt{color:var(--muted);font-size:.9rem}
+.contact dd{margin:0;overflow-wrap:anywhere}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:820px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.95rem}
+th{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.empty{color:var(--accent)}
+.districts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.src{font-size:.82rem;color:var(--muted)}
+footer{padding:36px 0 56px;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+[hidden]{display:none !important}
+</style>
+<style>
+.week{padding:40px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:20px}
+.week:first-of-type{padding-top:8px}
+.story{background:var(--surface);border:1px solid var(--line);padding:22px 24px;display:flex;flex-direction:column;gap:10px;max-width:760px}
+.story h3{font-size:1.3rem}
+.story .why{border-top:1px solid var(--line);padding-top:10px}
+.story .why strong{color:var(--accent);font-weight:600}
+.newsnote{font-size:.9rem;color:var(--muted);padding:32px 0 8px;max-width:62ch}
+</style>
+</head>
+<body>
+
+<header class="harbor" id="top">
+  <canvas id="chart" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/">Dana Point Properties</a>
+      <div class="links">
+        <a href="/">Home</a>
+        <a href="/#snapshot">Market Snapshot</a>
+        <a href="/news/" aria-current="page">News</a>
+        <a href="/#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <p class="eyebrow">News · Dana Point</p>
+      <h1>Dana Point property and business news</h1>
+      <p class="lede">A short weekly roundup of the property and business news that matters in Dana Point. Each story gets a plain summary, a line on why it matters and a link to the original reporting.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="week" aria-labelledby="w1">
+      <p class="eyebrow muted">Week of December 7, 2026</p>
+      <h2 id="w1">The harbor, a new council and a holiday push downtown</h2>
+      <article class="story"><h3>Harbor marina passes 80 percent; hotels still on hold</h3><p>More than 80 percent of the 15-phase marina rebuild is now complete, and Phase 13 on the East Island is expected to finish by the end of 2026. On the land side, demolition of the Wharf buildings began this fall, while Dana Wharf Sportfishing and Catalina Express stay open and are expected to move into temporary trailers as work continues. The two planned harbor hotels remain on hold after the county Board of Supervisors deadlocked on their ground leases on August 25, and The Log reports the timeline is uncertain.</p><p class="why"><strong>Why it matters:</strong> With the Wharf closed and the hotels unresolved, visitor traffic near the harbor runs through the parking structure and the remaining excursion operators for now. Nearby owners and tenants should expect an active construction zone for some time.</p><p class="src">Source: <a href="https://thelog.com/dana-point-harbor-revitalization-moves-forward-as-marina-construction-nears-completion/">The Log, December 3, 2026</a>; <a href="https://danapointharbor.com/revitalization/construction-schedule/">Dana Point Harbor construction schedule</a></p></article>
+<article class="story"><h3>New council leadership for 2027</h3><p>At its December 1 meeting, the City Council chose Mike Frost as mayor, and Heidi Riggs took the District 3 seat held by outgoing Council Member Jamie Federico. The meeting's agenda carried no land-use or development items; the consent calendar approved the 2027 council meeting schedule and the 2027 special event calendar.</p><p class="why"><strong>Why it matters:</strong> The council has the final say on zoning changes, planning appeals and harbor-adjacent city decisions. The 2027 event calendar also shapes the busy weekends for Lantern District and harbor businesses.</p><p class="src">Source: <a href="https://www.danapoint.org/files/assets/city/v/2/city-council/documents/meetings-agendas-and-minutes/2026/12012026/a120126-linked.pdf">City of Dana Point, December 1, 2026 agenda</a>; Dana Point Times, December 2026</p></article>
+<article class="story"><h3>Mast &amp; Brine opens on Pacific Coast Highway</h3><p>Mast &amp; Brine opened at 34118 Pacific Coast Highway in the Lantern District, and the Dana Point Chamber of Commerce marked its grand opening with a ribbon cutting on December 2.</p><p class="why"><strong>Why it matters:</strong> Every new opening on the PCH stretch of the Lantern District adds a reason to stop downtown while the harbor's restaurants are closed for construction.</p><p class="src">Source: <a href="https://business.danapointchamber.com/events">Dana Point Chamber of Commerce events</a>, December 2, 2026; Dana Point Times</p></article>
+<article class="story"><h3>Holiday shop-local push: 95 businesses and a Prado Square market</h3><p>The Chamber's "Loyal to Local" holiday campaign is back with 95 participating businesses. A holiday pop-up market is set for Prado Square on Saturday, December 12.</p><p class="why"><strong>Why it matters:</strong> December traffic matters most for downtown retailers and restaurants, and these events are aimed at keeping holiday spending in town.</p><p class="src">Source: <a href="https://www.picketfencemedia.com/danapointtimes/">Dana Point Times</a>, December 2026</p></article>
+
+    </section>
+    <p class="newsnote">Summaries are written for this site and link to the original sources. Spot an error or a story we missed? Email <a href="mailto:ken@sierracreekventures.com?subject=Dana%20Point%20Properties%20news">ken@sierracreekventures.com</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sierra Creek Ventures</span>
+    <span>Sierra Creek Ventures Inc., California DRE #02367321. Kenneth Robertson, broker officer, DRE #01136936. 301 Forest Avenue, Laguna Beach, CA 92651.</span>
+    <span>© 2026 Dana Point Properties</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var c=document.getElementById('chart');
+  function draw(){
+    try{
+      var r=c.getBoundingClientRect(); if(!r.width||!r.height) return;
+      var d=window.devicePixelRatio||1; c.width=r.width*d; c.height=r.height*d;
+      var x=c.getContext('2d'); x.setTransform(d,0,0,d,0,0); x.clearRect(0,0,r.width,r.height); x.lineWidth=1;
+      for(var i=0;i<15;i++){
+        x.beginPath(); x.strokeStyle='rgba(238,244,243,'+(0.04+i*0.011)+')';
+        for(var px=0;px<=r.width+8;px+=8){
+          var y=r.height*(0.12+i*0.065)+Math.sin(px/150+i*0.55)*13*(1+i*0.11)+Math.sin(px/57+i)*4;
+          if(px===0) x.moveTo(px,y); else x.lineTo(px,y);
+        }
+        x.stroke();
+      }
+    }catch(e){}
+  }
+  window.addEventListener('resize',draw); draw();
+})();
+</script>
+</body>
+</html>
